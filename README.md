@@ -1,8 +1,10 @@
 # Digital Game Board
 
 We built a physical board for chess, checkers, and tic-tac-toe as our HTL
-diploma project. You play with real pieces, and the board detects where
-they are and uses LEDs under the squares to give feedback during the game.
+diploma project. We wanted to make it easier for beginners to learn by
+playing. The board detects where the pieces are and uses LEDs under the
+squares to give feedback. In chess, for example, the LEDs show where a
+piece can legally move.
 
 ![Digital Game Board with chess pieces and illuminated squares](images/board_angled.jpeg)
 
