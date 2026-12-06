@@ -22,7 +22,6 @@ in its base, so the sensor under a square can tell whether a piece is
 sitting on it. That gives the firmware a way to detect when a piece is
 lifted or placed.
 
-![](images/)
 An ESP32 reads the sensors, runs the game logic, and updates the LEDs.
 We wrote the firmware in C++ using the Arduino framework and PlatformIO.
 The games share the same board hardware, with separate rules for each
